@@ -27,4 +27,4 @@ Added four domain features inside a reproducible `ColumnTransformer` + `Pipeline
 - `churn_model_pipeline.joblib` — saved best pipeline & threshold
 - `predict_new.py` — inference script for new customer data
 - `predictions.csv` — 20 sample customer churn predictions
-- `eda_5_charts.png`, `model_roc_comparison.png`, `final_confusion_matrix.png`
+- `eda_5_charts.png`, `model_roc_comparison.png`, `final_confusion_matrix.png`'n---'Sumitted for Week 2 Day % review.
